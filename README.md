@@ -1,6 +1,6 @@
 # Long runs of smooth integers and the cost of simultaneous factorization
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25705758.svg)](https://doi.org/10.5281/zenodo.25705758)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25705758.svg)](https://doi.org/10.5281/zenodo.25705758) [![Hexagon](https://img.shields.io/badge/Hexagon-2612.10235-%23006F73)](https://hexagonmath.org/2612.10235)
 
 This repository contains the research materials accompanying the paper:
 

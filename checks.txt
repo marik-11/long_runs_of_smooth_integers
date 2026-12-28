@@ -1,0 +1,10 @@
+r=42: all 780 ordinary pairs passed; step=397320, centre=1588072369
+  p=17: (index, valuation) = [(16, 1), (33, 2), (50, 1)]
+  p=19: (index, valuation) = [(16, 1), (35, 2), (54, 1)]
+  p=23: (index, valuation) = [(20, 1), (43, 1)]
+  p=29: (index, valuation) = [(20, 1), (49, 1)]
+r=60: all 1653 ordinary pairs passed; step=7327320, centre=36264622079449
+r=78: all 2850 ordinary pairs passed; step=3065102040, centre=18754131961009
+r=100: all 4753 ordinary pairs passed; step=95483748360, centre=2357221556579827921
+Cubic identity: exact coefficient check passed.
+Section 11: 54024 local cases passed.
